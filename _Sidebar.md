@@ -4,7 +4,7 @@
 
 [팀원활동](https://github.com/boostcampwm-2021/web10-CowDogTing/wiki/%ED%8C%80%EC%9B%90-%ED%99%9C%EB%8F%99)
 
-[프로젝트 선정 동기]()
+[프로젝트 선정 동기](https://github.com/boostcampwm-2021/web10-CowDogTing/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%84%A0%EC%A0%95-%EB%8F%99%EA%B8%B0)
 
 # 🔥 목표
 

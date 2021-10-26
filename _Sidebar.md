@@ -39,58 +39,7 @@
 
 # [<img src="https://coollogo.net/wp-content/uploads/2021/03/MySql-logo.svg" width="50" height="40" /> 데이터베이스]()
 
-<details>
-        <summary> <h1> 🖥️ 코드 리뷰 </h1> </summary>
-
-
-[11/02 화]()
-
-[11/03 수]()
-
-[11/04 목]()
-
-[11/05 금]()
-
-[11/08 월]()
-
-[11/09 화]()
-
-[11/10 수]()
-
-[11/11 목]()
-
-[11/12 금]()
-
-[11/15 월]()
-
-[11/16 화]()
-
-[11/17 수]()
-
-[11/18 목]()
-
-[11/19 금]()
-
-[11/22 월]()
-
-[11/23 화]()
-
-[11/24 수]()
-
-[11/25 목]()
-
-[11/26 금]()
-
-[11/29 월]()
-
-[11/30 화]()
-
-[12/01 수]()
-
-[12/02 목]()
-
-</details>
-
+# [🖥️ 코드 리뷰](https://github.com/boostcampwm-2021/web10-CowDogTing/wiki/%F0%9F%96%A5%EF%B8%8F-%EC%BD%94%EB%93%9C-%EB%A6%AC%EB%B7%B0)
 
 # 📒 학습
 [Atomic 디자인](https://github.com/boostcampwm-2021/web10-CowDogTing/wiki/Atomic-%EB%94%94%EC%9E%90%EC%9D%B8)

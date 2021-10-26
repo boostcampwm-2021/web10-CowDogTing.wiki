@@ -1,6 +1,6 @@
 <div>
     <h1>:two_men_holding_hands: 민태홍 남친구함</h1>
-    <li>[팀원소개](https://github.com/boostcampwm-2021/web10-CowDogTing/wiki/%ED%8C%80%EC%9B%90%EC%86%8C%EA%B0%9C)</li>
+[팀원소개](https://github.com/boostcampwm-2021/web10-CowDogTing/wiki/%ED%8C%80%EC%9B%90%EC%86%8C%EA%B0%9C)
     <h1>:fire: 목표</h1>
     <h1>:exclamation: 기본 규칙</h1>
     <h1>📅 일정</h1>

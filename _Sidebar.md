@@ -8,13 +8,13 @@
 
 # 🔥 목표
 
-[김영진]()
+[김영진](https://github.com/boostcampwm-2021/web10-CowDogTing/wiki/%EB%AA%A9%ED%91%9C_%EA%B9%80%EC%98%81%EC%A7%84)
 
-[민태홍]()
+[민태홍](https://github.com/boostcampwm-2021/web10-CowDogTing/wiki/%EB%AA%A9%ED%91%9C_%EB%AF%BC%ED%83%9C%ED%99%8D)
 
-[이윤성]()
+[이윤성](https://github.com/boostcampwm-2021/web10-CowDogTing/wiki/%EB%AA%A9%ED%91%9C_%EC%9D%B4%EC%9C%A4%EC%84%B1)
 
-[홍한솔]()
+[홍한솔](https://github.com/boostcampwm-2021/web10-CowDogTing/wiki/%EB%AA%A9%ED%91%9C_%ED%99%8D%ED%95%9C%EC%86%94)
 
 # 기본규칙
 

@@ -40,8 +40,6 @@
 # [🔧 기술 스택]()
 
 # [<img src="https://user-images.githubusercontent.com/64246267/138799996-f1627ccb-2e95-4ce7-b7e6-e6442db28a89.png" width="30" height="30" />데이터베이스]()
-![image](https://user-images.githubusercontent.com/64246267/138799996-f1627ccb-2e95-4ce7-b7e6-e6442db28a89.png){:width="30" height="30"}
-<img src="https://user-images.githubusercontent.com/64246267/138799996-f1627ccb-2e95-4ce7-b7e6-e6442db28a89.png" width="30" height="30" />
 # 🖥️ 코드 리뷰
 [11/02 화]()
 
@@ -94,7 +92,7 @@
 
 [Docker]()
 
-# ![image](https://user-images.githubusercontent.com/64246267/138799975-bd27d955-4869-4bf6-bc36-5e4304d2c87b.png){: width="30" height="30"}깃 전략
+# <img src="https://user-images.githubusercontent.com/64246267/138799975-bd27d955-4869-4bf6-bc36-5e4304d2c87b.png" width="30" height="30" />깃 전략
 [Git Branch 전략]()
 
 [Git Commit Message 규칙]()

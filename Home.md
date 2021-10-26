@@ -1,5 +1,13 @@
 <img src="https://user-images.githubusercontent.com/64246267/138801849-61178d29-1a9a-4723-bcb9-ac3f5d2ce4a7.png" align="center" />
 
+## 기술 스택
+<img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=white">
+<img src="https://img.shields.io/badge/Mysql-4479A1?style=for-the-badge&logo=mysql&logoColor=white">
+<img src="https://img.shields.io/badge/express-00DC00?style=for-the-badge&logo=express&logoColor=white">  
+<img src="https://img.shields.io/badge/Typescript-007396?style=for-the-badge&logo=typescript&logoColor=white">
+<img src="https://img.shields.io/badge/Eslint-F7DF1E?style=for-the-badge&logo=eslint&logoColor=white">
+<img src="https://img.shields.io/badge/Prettier-000000?style=for-the-badge&logo=prettier&logoColor=white">
+
 ## 👨 팀원소개
 
 | J039   | J080   | J154  | J220   |

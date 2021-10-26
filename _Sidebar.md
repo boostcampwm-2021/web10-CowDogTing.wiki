@@ -23,7 +23,7 @@
 [그라운드 룰](https://github.com/boostcampwm-2021/web10-CowDogTing/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
 
 # 📅 일정
-[1 주차](https://github.com/boostcampwm-2021/web10-CowDogTing/wiki/%EC%9D%BC%EC%A0%95_1-%EC%A3%BC%EC%B0%A8)
+[1 주차](https://github.com/boostcampwm-2021/web10-CowDogTing/projects/1)
 
 [2 주차]()
 

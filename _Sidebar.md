@@ -42,15 +42,13 @@
 # [<img src="https://coollogo.net/wp-content/uploads/2021/03/MySql-logo.svg" width="50" height="40" /> 데이터베이스]()
 
 <details>
-    <summary> 
-        <h1> 🖥️ 코드 리뷰</h1> 
-    </summary>
+    <h1>
+        <summary> 🖥️ 코드 리뷰 </summary> 
+    </h1>
 
     <div markdown="1">
 [11/02 화]()
-    </div>
 
-<div markdown="2">
 [11/03 수]()
 
 [11/04 목]()
@@ -95,7 +93,7 @@
 
 [12/02 목]()
 
-</div>
+    </div>
 </details>
 
 

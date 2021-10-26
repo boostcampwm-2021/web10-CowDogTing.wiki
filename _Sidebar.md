@@ -40,8 +40,8 @@
 
 # [🔧 기술 스택]()
 
-# [<img src="https://user-images.githubusercontent.com/64246267/138799996-f1627ccb-2e95-4ce7-b7e6-e6442db28a89.png" width="30" height="30" />데이터베이스]()
-<img src="https://coollogo.net/wp-content/uploads/2021/03/MySql-logo.svg" width="30" height="30" />
+# [<img src="https://coollogo.net/wp-content/uploads/2021/03/MySql-logo.svg" width="50" height="50" /> 데이터베이스]()
+
 # 🖥️ 코드 리뷰
 [11/02 화]()
 

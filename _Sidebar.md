@@ -40,7 +40,7 @@
 
 # [🔧 기술 스택]()
 
-# [<img src="https://coollogo.net/wp-content/uploads/2021/03/MySql-logo.svg" width="50" height="50" /> 데이터베이스]()
+# [<img src="https://coollogo.net/wp-content/uploads/2021/03/MySql-logo.svg" width="50" height="40" /> 데이터베이스]()
 
 # 🖥️ 코드 리뷰
 [11/02 화]()

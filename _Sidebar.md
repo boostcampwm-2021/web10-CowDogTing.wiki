@@ -39,9 +39,9 @@
 
 # [🔧 기술 스택]()
 
-# [![image](https://user-images.githubusercontent.com/64246267/138799996-f1627ccb-2e95-4ce7-b7e6-e6442db28a89.png){:width="30" height="30"}데이터베이스]()
+# [<img src="https://user-images.githubusercontent.com/64246267/138799996-f1627ccb-2e95-4ce7-b7e6-e6442db28a89.png" width="30" height="30" />데이터베이스]()
 ![image](https://user-images.githubusercontent.com/64246267/138799996-f1627ccb-2e95-4ce7-b7e6-e6442db28a89.png){:width="30" height="30"}
-<img src="https://user-images.githubusercontent.com/64246267/138799996-f1627ccb-2e95-4ce7-b7e6-e6442db28a89.png" width="10px" height="10px" />
+<img src="https://user-images.githubusercontent.com/64246267/138799996-f1627ccb-2e95-4ce7-b7e6-e6442db28a89.png" width="30" height="30" />
 # 🖥️ 코드 리뷰
 [11/02 화]()
 

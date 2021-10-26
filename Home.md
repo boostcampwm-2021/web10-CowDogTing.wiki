@@ -9,6 +9,9 @@
 <img src="https://img.shields.io/badge/Prettier-000000?style=for-the-badge&logo=prettier&logoColor=white">
 
 ## Resources
+- [데모 영상]()
+- [Backlog]()
+- [목업]()
 
 ## 👨 팀원소개
 

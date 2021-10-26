@@ -1,0 +1,12 @@
+- React ⇒ 왜?
+- TypeScript ⇒ 왜?
+- Recoil ⇒ 왜?
+- Express ⇒ 왜?
+- MySQL ⇒ 왜?
+- ORM ⇒ 왜?
+- 로그인 ( 쿠키 / 세션 ) ⇒ 왜?
+- passport
+- eslint airbnb ⇒ 왜?
+- pritter ⇒ 왜?
+- Front-End → Atomic 디자인
+- Back-End → MV 패턴

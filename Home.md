@@ -1,5 +1,17 @@
-## 👨 [팀원소개](https://github.com/boostcampwm-2021/web10-CowDogTing/wiki/%ED%8C%80%EC%9B%90%EC%86%8C%EA%B0%9C)
+<img src="https://user-images.githubusercontent.com/64246267/138801849-61178d29-1a9a-4723-bcb9-ac3f5d2ce4a7.png" align="center" />
 
-## [팀원 활동]()
+## 👨 팀원소개
 
-## [프로젝트 선정 동기]()
+| J039   | J080   | J154  | J220   |
+| :------: | :------: | :------: | :------: |
+| [김영진](https://github.com/jin-Pro) | [민태홍](https://github.com/taehong0-0) | [이윤성](https://github.com/ddaynew365) | [홍한솔](https://github.com/Noelsky-code) |
+
+  ## 🗣 자기소개
+  ### 김영진
+  > ㅎㅇ 내이름 갓영진 부캠 반박불가 넘버원`
+  ### 민태홍
+  > ㅎㅇ 내이름 갓태홍 부캠 프로게이머 
+  ### 이윤성
+  > 안녕하십니까
+  ### 홍한솔
+  > ㅎㅇ 내이름 갓한솔 그냥 배포기계 눈감고 40초 컷 백엔드? so~ ez 다물어봐

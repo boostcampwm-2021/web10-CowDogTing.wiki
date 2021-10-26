@@ -3,6 +3,7 @@
 <img src="https://img.shields.io/badge/express-00DC00?style=for-the-badge&logo=express&logoColor=white">  
 <img src="https://img.shields.io/badge/Typescript-007396?style=for-the-badge&logo=typescript&logoColor=white">
 <img src="https://img.shields.io/badge/Eslint-F7DF1E?style=for-the-badge&logo=eslint&logoColor=white">
+<img src="https://img.shields.io/badge/Prettier-000000?style=for-the-badge&logo=prettier&logoColor=white">
 
 ## React ⇒ 왜?
 ## TypeScript ⇒ 왜?

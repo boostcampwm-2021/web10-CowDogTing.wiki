@@ -97,9 +97,11 @@
 </details>
 
 # 📒 학습
-[Atomic 디자인]()
+[Atomic 디자인](https://github.com/boostcampwm-2021/web10-CowDogTing/wiki/Atomic-%EB%94%94%EC%9E%90%EC%9D%B8)
 
-[Docker]()
+[Docker](https://github.com/boostcampwm-2021/web10-CowDogTing/wiki/Docker)
+
+[페이지 템플릿](https://github.com/boostcampwm-2021/web10-CowDogTing/wiki/%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80-%ED%85%9C%ED%94%8C%EB%A6%BF)
 
 # <img src="https://user-images.githubusercontent.com/64246267/138801247-fcb97ec6-16f4-48a2-91ad-84966bbcc8e6.png" width="30" height="30" /> 깃 전략
 [Git Branch 전략]()

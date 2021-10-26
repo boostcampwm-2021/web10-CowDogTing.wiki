@@ -93,7 +93,7 @@
 
 [Docker]()
 
-# <img src="https://user-images.githubusercontent.com/64246267/138801247-fcb97ec6-16f4-48a2-91ad-84966bbcc8e6.png" width="30" height="30" />깃 전략
+# <img src="https://user-images.githubusercontent.com/64246267/138801247-fcb97ec6-16f4-48a2-91ad-84966bbcc8e6.png" width="30" height="30" /> 깃 전략
 [Git Branch 전략]()
 
 [Git Commit Message 규칙]()

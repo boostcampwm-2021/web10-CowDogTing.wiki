@@ -28,3 +28,11 @@ Container-Presentational Components Pattern이 존재하지만, Hook의 발달�
 ### 장점 
 - 별도의 의존성 모듈 설치 필요없이 이미지 다운 → 컨테이너 생성만 하면 프로세스를 위한 환경을 바로 구축가능
 -
+
+## 홈페이지 템플릿
+[템플릿 사이트](https://ko.wix.com/website/templates/html/most-popular)
+### 사용 이유
+- 디자인이 물론 이쁘고 잘 되어있으면 좋지만 디자인을 하는데 많은 시간을 투자하지 않았으면 좋을 것 같다고 생각함
+- 해당 템플릿을 보고 원하는 디자인을 골라서 해당 디자인을 따라 만드는 느낌으로 하자
+
+<u>***We are `개발자` Not `Designer`***</u>

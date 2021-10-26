@@ -1,3 +1,5 @@
+![image](https://user-images.githubusercontent.com/64246267/138801247-fcb97ec6-16f4-48a2-91ad-84966bbcc8e6.png)
+
 # 👬 민태홍 남친구함
 
 [팀원소개](https://github.com/boostcampwm-2021/web10-CowDogTing/wiki/%ED%8C%80%EC%9B%90%EC%86%8C%EA%B0%9C)

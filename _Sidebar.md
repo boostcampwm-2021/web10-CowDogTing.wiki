@@ -42,13 +42,9 @@
 
 # [<img src="https://coollogo.net/wp-content/uploads/2021/03/MySql-logo.svg" width="50" height="40" /> 데이터베이스]()
 
-# 🖥️ 코드 리뷰
 <details>
-<summary>here</summary>
+<summary># 🖥️ 코드 리뷰</summary>
 <div markdown="1'>
-ad
-</div>
-</details>
 
 [11/02 화]()
 
@@ -95,6 +91,9 @@ ad
 [12/01 수]()
 
 [12/02 목]()
+
+</div>
+</details>
 
 # 📒 학습
 [Atomic 디자인]()

@@ -18,14 +18,14 @@
 
 # 기본규칙
 
-[작업 시간]()
+[작업 시간](https://github.com/boostcampwm-2021/web10-CowDogTing/wiki/%EC%9E%91%EC%97%85-%EC%8B%9C%EA%B0%84)
 
 [개발 규칙]()
 
-[그라운드 룰]()
+[그라운드 룰](https://github.com/boostcampwm-2021/web10-CowDogTing/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
 
 # 📅 일정
-[1 주차]()
+[1 주차](https://github.com/boostcampwm-2021/web10-CowDogTing/wiki/%EC%9D%BC%EC%A0%95_1-%EC%A3%BC%EC%B0%A8)
 
 [2 주차]()
 

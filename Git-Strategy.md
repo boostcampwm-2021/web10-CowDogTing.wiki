@@ -12,5 +12,3 @@ Refactor: 기존 기능을 유지하면서 리팩토링 할때 (성능 및 가�
 Doc: 주석 작업 or 리드미 등 문서 작업
 Etc: 기타, 파일, 설정
 ```
-
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/61cff06f-c6b2-4829-99e2-3ad460b43bc6/Untitled.png)

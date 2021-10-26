@@ -35,7 +35,7 @@
 
 [6 주차](https://github.com/boostcampwm-2021/web10-CowDogTing/projects/6)
 
-# [🔧 기술 스택]()
+# [🔧 기술 스택](https://github.com/boostcampwm-2021/web10-CowDogTing/wiki/Tech-Stack)
 
 # [<img src="https://coollogo.net/wp-content/uploads/2021/03/MySql-logo.svg" width="50" height="40" /> 데이터베이스]()
 

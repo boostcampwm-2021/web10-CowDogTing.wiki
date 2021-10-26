@@ -1,4 +1,3 @@
-![image](https://user-images.githubusercontent.com/64246267/138801247-fcb97ec6-16f4-48a2-91ad-84966bbcc8e6.png)
 
 # 👬 민태홍 남친구함
 
@@ -94,7 +93,7 @@
 
 [Docker]()
 
-# <img src="https://user-images.githubusercontent.com/64246267/138799975-bd27d955-4869-4bf6-bc36-5e4304d2c87b.png" width="30" height="30" />깃 전략
+# <img src="https://user-images.githubusercontent.com/64246267/138801247-fcb97ec6-16f4-48a2-91ad-84966bbcc8e6.png" width="30" height="30" />깃 전략
 [Git Branch 전략]()
 
 [Git Commit Message 규칙]()

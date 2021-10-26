@@ -8,6 +8,8 @@
 <img src="https://img.shields.io/badge/Eslint-F7DF1E?style=for-the-badge&logo=eslint&logoColor=white">
 <img src="https://img.shields.io/badge/Prettier-000000?style=for-the-badge&logo=prettier&logoColor=white">
 
+## Resources
+
 ## 👨 팀원소개
 
 | J039   | J080   | J154  | J220   |

@@ -159,3 +159,6 @@
 # [👽 테스트 케이스]
 
 # [기타]
+
+![image](https://user-images.githubusercontent.com/64246267/138799996-f1627ccb-2e95-4ce7-b7e6-e6442db28a89.png)
+![image](https://user-images.githubusercontent.com/64246267/138799975-bd27d955-4869-4bf6-bc36-5e4304d2c87b.png)

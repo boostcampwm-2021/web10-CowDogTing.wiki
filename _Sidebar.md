@@ -25,15 +25,15 @@
 # 📅 일정
 [1 주차](https://github.com/boostcampwm-2021/web10-CowDogTing/projects/1)
 
-[2 주차]()
+[2 주차](https://github.com/boostcampwm-2021/web10-CowDogTing/projects/2)
 
-[3 주차]()
+[3 주차](https://github.com/boostcampwm-2021/web10-CowDogTing/projects/3)
 
-[4 주차]()
+[4 주차](https://github.com/boostcampwm-2021/web10-CowDogTing/projects/4)
 
-[5 주차]()
+[5 주차](https://github.com/boostcampwm-2021/web10-CowDogTing/projects/5)
 
-[6 주차]()
+[6 주차](https://github.com/boostcampwm-2021/web10-CowDogTing/projects/6)
 
 # [🔧 기술 스택]()
 

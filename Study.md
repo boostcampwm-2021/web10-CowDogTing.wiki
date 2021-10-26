@@ -1,4 +1,4 @@
-- Atomic 디자인   //   김영진
+## Atomic 디자인   //   김영진
     
     [리액트 어플리케이션 구조 - 아토믹 디자인](https://ui.toast.com/weekly-pick/ko_20200213)
     
@@ -16,7 +16,7 @@
     
     때문에 Atomic 패턴을 학습하기로 하였다.
     
-- Docker
+## Docker
     
     [https://subicura.com/2017/01/19/docker-guide-for-beginners-1.html](https://subicura.com/2017/01/19/docker-guide-for-beginners-1.html)
     

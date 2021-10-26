@@ -1,4 +1,3 @@
-
 # 👬 민태홍 남친구함
 
 [팀원소개](https://github.com/boostcampwm-2021/web10-CowDogTing/wiki/%ED%8C%80%EC%9B%90%EC%86%8C%EA%B0%9C)
@@ -43,12 +42,15 @@
 # [<img src="https://coollogo.net/wp-content/uploads/2021/03/MySql-logo.svg" width="50" height="40" /> 데이터베이스]()
 
 <details>
-<h1> 🖥️ 코드 리뷰</h1>
-<div markdown="1'>
-[]()
+    <summary> 
+        <h1> 🖥️ 코드 리뷰</h1> 
+    </summary>
 
+    <div markdown="1">
 [11/02 화]()
+    </div>
 
+<div markdown="2">
 [11/03 수]()
 
 [11/04 목]()
@@ -95,6 +97,7 @@
 
 </div>
 </details>
+
 
 # 📒 학습
 [Atomic 디자인](https://github.com/boostcampwm-2021/web10-CowDogTing/wiki/Atomic-%EB%94%94%EC%9E%90%EC%9D%B8)

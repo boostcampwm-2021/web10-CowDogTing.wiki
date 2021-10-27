@@ -6,6 +6,8 @@
 
 [프로젝트 선정 동기](https://github.com/boostcampwm-2021/web10-CowDogTing/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%84%A0%EC%A0%95-%EB%8F%99%EA%B8%B0)
 
+[기획]()
+
 # 🔥 목표
 
 [김영진](https://github.com/boostcampwm-2021/web10-CowDogTing/wiki/%EB%AA%A9%ED%91%9C_%EA%B9%80%EC%98%81%EC%A7%84)

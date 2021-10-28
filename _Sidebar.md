@@ -73,3 +73,4 @@
 # [👽 테스트 케이스](https://github.com/boostcampwm-2021/web10-CowDogTing/wiki/%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%BC%80%EC%9D%B4%EC%8A%A4)
 
 # [🎸 기타](https://github.com/boostcampwm-2021/web10-CowDogTing/wiki/%F0%9F%8E%B8--%EA%B8%B0%ED%83%80)
+ [고려사항 및 에러]()

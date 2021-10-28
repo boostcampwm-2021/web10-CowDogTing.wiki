@@ -24,6 +24,7 @@ COWDOGTING
 | J039   | J080   | J154  | J220   |
 | :------: | :------: | :------: | :------: |
 | [김영진](https://github.com/jin-Pro) | [민태홍](https://github.com/taehong0-0) | [이윤성](https://github.com/ddaynew365) | [홍한솔](https://github.com/Noelsky-code) |
+| <img src="https://github.com/jin-Pro.png" /> | <img src="https://github.com/taehong0-0.png" /> | <img src="https://github.com/ddaynew365.png" /> | <img src="https://github.com/Noelsky-code.png" /> |
 
   ## 🗣 자기소개
   - ### 김영진

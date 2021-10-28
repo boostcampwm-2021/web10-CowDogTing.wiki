@@ -52,6 +52,8 @@
 
 [스크롤 애니메이션(애플)](https://github.com/boostcampwm-2021/web10-CowDogTing/wiki/%EC%8A%A4%ED%81%AC%EB%A1%A4-%EC%95%A0%EB%8B%88%EB%A9%94%EC%9D%B4%EC%85%98-(%EC%95%A0%ED%94%8C))
 
+[ axios vs fetch ](https://github.com/boostcampwm-2021/web10-CowDogTing/wiki/axios-VS-fetch)
+
 # <img src="https://user-images.githubusercontent.com/64246267/138801247-fcb97ec6-16f4-48a2-91ad-84966bbcc8e6.png" width="30" height="30" /> 깃 전략
 [Git Branch 전략](https://blog.appkr.dev/learn-n-think/comparing-workflows/#32-%EC%9D%B4%EB%A0%A5%EC%9D%84-%EA%B8%B0%EB%A1%9D%ED%95%98%EB%8A%94-%EB%B8%8C%EB%9E%9C%EC%B9%98)
 

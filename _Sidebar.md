@@ -8,6 +8,7 @@
 
 [기획](https://github.com/boostcampwm-2021/web10-CowDogTing/wiki/%EA%B8%B0%ED%9A%8D)
 
+[API 기획](https://github.com/boostcampwm-2021/web10-CowDogTing/wiki/Api-%EB%B0%8F-%EC%86%8C%EC%BC%93-%EA%B8%B0%ED%9A%8D)
 # 🔥 목표
 
 [김영진](https://github.com/boostcampwm-2021/web10-CowDogTing/wiki/%EB%AA%A9%ED%91%9C_%EA%B9%80%EC%98%81%EC%A7%84)

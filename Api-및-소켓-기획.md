@@ -10,25 +10,22 @@ Data Request Flow
 
 ```        
 Recoil = {
-    myInfo : {
+    user : {
         id : yj,
         image : Image,
         email : dnjun2@na.com,
         P-N : 010-dfas,
         Location : 우만동,
-        image : asffasd,
-        age : 23
-    },
-    joinChatRooms : [{
-        roomID : 1,
-        안읽은 메세지 수 : 5,
-    },{
-        roomID : 2,
-        안읽은 메세지 수 : 4,
-    }],
-    ChatsInfo : null
-    teamID : 팀명
-    teamInfo : null
+        age : 23,
+        teamID : 팀명,
+        joinChatRooms : [{
+             roomID : 1,
+             안읽은 메세지 수 : 5,
+             },{
+            roomID : 2,
+            안읽은 메세지 수 : 4,
+            }],
+        }
 }
 ```
 - MainPage.tsx

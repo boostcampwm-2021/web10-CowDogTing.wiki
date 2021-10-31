@@ -9,3 +9,5 @@
 ### [ axios vs fetch ](https://github.com/boostcampwm-2021/web10-CowDogTing/wiki/axios-VS-fetch)
 
 ### [ React webpack.config.js 분석 ](https://velog.io/@jinpro/React-CRA)
+
+쿠키,세션 passport 전략 [참고](https://velog.io/@kmlee95/%EC%BF%A0%ED%82%A4%EC%99%80-%EC%84%B8%EC%85%98-passport-%EC%A0%84%EB%9E%B5)

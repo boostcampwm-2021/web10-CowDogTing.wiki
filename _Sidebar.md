@@ -24,19 +24,6 @@
 
 [그라운드 룰](https://github.com/boostcampwm-2021/web10-CowDogTing/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
 
-# 📅 일정
-[1 주차](https://github.com/boostcampwm-2021/web10-CowDogTing/projects/1)
-
-[2 주차](https://github.com/boostcampwm-2021/web10-CowDogTing/projects/2)
-
-[3 주차](https://github.com/boostcampwm-2021/web10-CowDogTing/projects/3)
-
-[4 주차](https://github.com/boostcampwm-2021/web10-CowDogTing/projects/4)
-
-[5 주차](https://github.com/boostcampwm-2021/web10-CowDogTing/projects/5)
-
-[6 주차](https://github.com/boostcampwm-2021/web10-CowDogTing/projects/6)
-
 # [🔧 기술 스택](https://github.com/boostcampwm-2021/web10-CowDogTing/wiki/%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D)
 
 # [<img src="https://coollogo.net/wp-content/uploads/2021/03/MySql-logo.svg" width="50" height="40" /> 데이터베이스]()
@@ -51,6 +38,19 @@
 [Git Branch 전략](https://blog.appkr.dev/learn-n-think/comparing-workflows/#32-%EC%9D%B4%EB%A0%A5%EC%9D%84-%EA%B8%B0%EB%A1%9D%ED%95%98%EB%8A%94-%EB%B8%8C%EB%9E%9C%EC%B9%98)
 
 [Git Commit Message 규칙](https://github.com/boostcampwm-2021/web10-CowDogTing/wiki/Git-Commit-Message-%EA%B7%9C%EC%B9%99)
+
+# 📅 일정
+[1 주차](https://github.com/boostcampwm-2021/web10-CowDogTing/projects/1)
+
+[2 주차](https://github.com/boostcampwm-2021/web10-CowDogTing/projects/2)
+
+[3 주차](https://github.com/boostcampwm-2021/web10-CowDogTing/projects/3)
+
+[4 주차](https://github.com/boostcampwm-2021/web10-CowDogTing/projects/4)
+
+[5 주차](https://github.com/boostcampwm-2021/web10-CowDogTing/projects/5)
+
+[6 주차](https://github.com/boostcampwm-2021/web10-CowDogTing/projects/6)
 
 # ✍️ 회고
 [1 주차](https://github.com/boostcampwm-2021/web10-CowDogTing/wiki/Web10-%ED%9A%8C%EA%B3%A0-1%EC%A3%BC%EC%B0%A8)

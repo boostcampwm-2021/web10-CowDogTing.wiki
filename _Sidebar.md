@@ -71,5 +71,7 @@
 
 # [👽 테스트 케이스](https://github.com/boostcampwm-2021/web10-CowDogTing/wiki/%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%BC%80%EC%9D%B4%EC%8A%A4)
 
+# [멘토님과의 시간]()
+
 # 🎸 기타
  [고려사항 및 에러](https://github.com/boostcampwm-2021/web10-CowDogTing/wiki/%EA%B3%A0%EB%A0%A4%EC%82%AC%ED%95%AD-%EB%B0%8F-%EC%97%90%EB%9F%AC%EC%82%AC%ED%95%AD)

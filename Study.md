@@ -22,3 +22,5 @@
 ### [css 가상 요소](https://github.com/boostcampwm-2021/web10-CowDogTing/wiki/CSS-%EA%B0%80%EC%83%81-%EC%9A%94%EC%86%8C)
 
 ### [WebRTC](https://github.com/boostcampwm-2021/web10-CowDogTing/wiki/WebRTC)
+
+### [배경 이미지만 opacity 주는 방법](https://github.com/boostcampwm-2021/web10-CowDogTing/wiki/background-%EC%9D%B4%EB%AF%B8%EC%A7%80%EB%A7%8C-opacity-%EC%A3%BC%EB%8A%94-%EB%B0%A9%EB%B2%95)

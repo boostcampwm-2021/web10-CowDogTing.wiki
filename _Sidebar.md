@@ -53,7 +53,7 @@
 # ✍️ 회고
 [1 주차](https://github.com/boostcampwm-2021/web10-CowDogTing/wiki/Web10-%ED%9A%8C%EA%B3%A0-1%EC%A3%BC%EC%B0%A8)
 
-[2 주차]()
+[2 주차](https://github.com/boostcampwm-2021/web10-CowDogTing/wiki/Web10-%ED%9A%8C%EA%B3%A0-2%EC%A3%BC%EC%B0%A8)
 
 [3 주차]()
 

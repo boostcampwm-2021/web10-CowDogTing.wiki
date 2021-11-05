@@ -28,8 +28,6 @@
 
 # [<img src="https://coollogo.net/wp-content/uploads/2021/03/MySql-logo.svg" width="50" height="40" /> 데이터베이스]()
 
-# [🖥️ 코드 리뷰](https://github.com/boostcampwm-2021/web10-CowDogTing/wiki/%F0%9F%96%A5%EF%B8%8F-%EC%BD%94%EB%93%9C-%EB%A6%AC%EB%B7%B0)
-
 # 📒 학습
 
 [학습](https://github.com/boostcampwm-2021/web10-CowDogTing/wiki/Study)

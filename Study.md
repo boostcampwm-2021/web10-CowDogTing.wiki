@@ -11,6 +11,7 @@
 
 # 이윤성
 - [express typescript 세팅 ](https://velog.io/@ddaynew365/Express-MVC-Typescript-%EB%B0%B1%EC%97%94%EB%93%9C-%EA%B0%9C%EB%B0%9C-%ED%99%98%EA%B2%BD-%EC%84%B8%ED%8C%85)
+- [passport 로그인 구현시 문제점들](https://velog.io/@ddaynew365/Passport%EB%A1%9C-%EB%A1%9C%EA%B7%B8%EC%9D%B8-%EA%B5%AC%ED%98%84%EC%8B%9C-%EB%B0%9C%EC%83%9D%ED%96%88%EB%8D%98-%EB%AC%B8%EC%A0%9C%EB%93%A4)
 
 # 홍한솔
 

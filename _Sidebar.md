@@ -78,3 +78,7 @@
 # 🎸 기타
  [고려사항 및 에러](https://github.com/boostcampwm-2021/web10-CowDogTing/wiki/%EA%B3%A0%EB%A0%A4%EC%82%AC%ED%95%AD-%EB%B0%8F-%EC%97%90%EB%9F%AC%EC%82%AC%ED%95%AD)
  [피어세션 1주차](https://github.com/boostcampwm-2021/web10-CowDogTing/wiki/11.05-%ED%94%BC%EC%96%B4-%EC%84%B8%EC%85%98)
+
+# 리팩토링
+
+- [1주차](https://github.com/boostcampwm-2021/web10-CowDogTing/wiki/1%EC%A3%BC%EC%B0%A8-%EB%A6%AC%ED%8C%A9%ED%86%A0%EB%A7%81)

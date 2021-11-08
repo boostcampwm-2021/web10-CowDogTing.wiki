@@ -5,6 +5,7 @@
 - [ Emotion 사용법 ](https://emotion.sh/docs/styled)
 - [ Recoil ](https://velog.io/@jinpro/Recoil-%EC%82%AC%EC%9A%A9%ED%95%98%EA%B8%B0)
 - [전역상태관리 역사](https://velog.io/@jinpro/React-%EC%A0%84%EC%97%AD-%EC%83%81%ED%83%9C%EA%B4%80%EB%A6%AC-%EC%97%AD%EC%82%AC)
+- [eslint error](https://velog.io/@jinpro/eslint)
 
 # 민태홍
 - [페이지 템플릿](https://github.com/boostcampwm-2021/web10-CowDogTing/wiki/%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80-%ED%85%9C%ED%94%8C%EB%A6%BF)
@@ -30,3 +31,4 @@
 - 쿠키,세션 passport 전략 
 [참고1](https://velog.io/@kmlee95/%EC%BF%A0%ED%82%A4%EC%99%80-%EC%84%B8%EC%85%98-passport-%EC%A0%84%EB%9E%B5)
 [참고2 매우 좋음](https://interconnection.tistory.com/74)
+- [eslint error](https://velog.io/@jinpro/eslint)

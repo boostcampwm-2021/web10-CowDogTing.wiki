@@ -75,6 +75,8 @@
 
 - [2주차](https://github.com/boostcampwm-2021/web10-CowDogTing/wiki/2%EC%A3%BC%EC%B0%A8-%EB%A9%98%ED%86%A0%EB%8B%98%EA%B3%BC%EC%9D%98-%EC%8B%9C%EA%B0%84)
 
+- [3주차](https://github.com/boostcampwm-2021/web10-CowDogTing/wiki/3%EC%A3%BC%EC%B0%A8-%EB%A9%98%ED%86%A0%EB%8B%98%EA%B3%BC%EC%9D%98-%EC%8B%9C%EA%B0%84)
+
 # 🔧 리팩토링
 
 - [1주차](https://github.com/boostcampwm-2021/web10-CowDogTing/wiki/1%EC%A3%BC%EC%B0%A8-%EB%A6%AC%ED%8C%A9%ED%86%A0%EB%A7%81)

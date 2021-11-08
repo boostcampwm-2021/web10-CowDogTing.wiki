@@ -13,6 +13,10 @@ COWDOGTING
 <img src="https://img.shields.io/badge/Typescript-007396?style=for-the-badge&logo=typescript&logoColor=white">
 <img src="https://img.shields.io/badge/Eslint-F7DF1E?style=for-the-badge&logo=eslint&logoColor=white">
 <img src="https://img.shields.io/badge/Prettier-000000?style=for-the-badge&logo=prettier&logoColor=white">
+<img src="https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=Swagger&logoColor=black">
+<img src="https://img.shields.io/badge/Sequelize-52B0E7?style=for-the-badge&logo=Sequelize&logoColor=black">
+
+
 
 ## Resources
 - [데모 영상]()

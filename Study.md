@@ -6,6 +6,8 @@
 - [ Recoil ](https://velog.io/@jinpro/Recoil-%EC%82%AC%EC%9A%A9%ED%95%98%EA%B8%B0)
 - [전역상태관리 역사](https://velog.io/@jinpro/React-%EC%A0%84%EC%97%AD-%EC%83%81%ED%83%9C%EA%B4%80%EB%A6%AC-%EC%97%AD%EC%82%AC)
 - [eslint error](https://velog.io/@jinpro/eslint)
+- [this - 1](https://velog.io/@jinpro/JavaScript-this-%EB%B0%B0%EA%B2%BD)
+- [this - 2](https://velog.io/@jinpro/JavaScript-this-%EB%B0%94%EC%9D%B8%EB%94%A9)
 
 # 민태홍
 - [페이지 템플릿](https://github.com/boostcampwm-2021/web10-CowDogTing/wiki/%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80-%ED%85%9C%ED%94%8C%EB%A6%BF)

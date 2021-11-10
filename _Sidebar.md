@@ -63,9 +63,9 @@
 
 # 스프린트
 
-[1 주차](https://github.com/boostcampwm-2021/web10-CowDogTing/wiki/1%EC%A3%BC%EC%B0%A8_%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8)
+[2 주차](https://github.com/boostcampwm-2021/web10-CowDogTing/wiki/1%EC%A3%BC%EC%B0%A8_%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8)
 
-[2 주차](https://github.com/boostcampwm-2021/web10-CowDogTing/wiki/2%EC%A3%BC%EC%B0%A8_%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8)
+[3 주차](https://github.com/boostcampwm-2021/web10-CowDogTing/wiki/2%EC%A3%BC%EC%B0%A8_%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8)
 
 # [🙆🏻 데일리 스크럼](https://github.com/boostcampwm-2021/web10-CowDogTing/wiki/%F0%9F%99%86%F0%9F%8F%BB--%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 
@@ -79,7 +79,7 @@
 
 # 🔧 리팩토링
 
-- [1주차](https://github.com/boostcampwm-2021/web10-CowDogTing/wiki/1%EC%A3%BC%EC%B0%A8-%EB%A6%AC%ED%8C%A9%ED%86%A0%EB%A7%81)
+- [2주차](https://github.com/boostcampwm-2021/web10-CowDogTing/wiki/1%EC%A3%BC%EC%B0%A8-%EB%A6%AC%ED%8C%A9%ED%86%A0%EB%A7%81)
 
 # 🎸 기타
  [고려사항 및 에러](https://github.com/boostcampwm-2021/web10-CowDogTing/wiki/%EA%B3%A0%EB%A0%A4%EC%82%AC%ED%95%AD-%EB%B0%8F-%EC%97%90%EB%9F%AC%EC%82%AC%ED%95%AD)

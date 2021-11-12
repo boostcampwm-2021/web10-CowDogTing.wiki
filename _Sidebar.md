@@ -67,8 +67,6 @@
 
 # [🙆🏻 데일리 스크럼](https://github.com/boostcampwm-2021/web10-CowDogTing/wiki/%F0%9F%99%86%F0%9F%8F%BB--%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 
-# [👽 테스트 케이스](https://github.com/boostcampwm-2021/web10-CowDogTing/wiki/%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%BC%80%EC%9D%B4%EC%8A%A4)
-
 # 멘토님과의 시간
 
 - [2주차](https://github.com/boostcampwm-2021/web10-CowDogTing/wiki/2%EC%A3%BC%EC%B0%A8-%EB%A9%98%ED%86%A0%EB%8B%98%EA%B3%BC%EC%9D%98-%EC%8B%9C%EA%B0%84)
@@ -86,3 +84,6 @@
  [피어세션 1주차](https://github.com/boostcampwm-2021/web10-CowDogTing/wiki/11.05-%ED%94%BC%EC%96%B4-%EC%84%B8%EC%85%98)
 
  [우리의 GoMean](https://github.com/boostcampwm-2021/web10-CowDogTing/wiki/%EC%9A%B0%EB%A6%AC%EC%9D%98-%EA%B3%A0%EB%AF%BC)
+
+
+# [👽 테스트 케이스](https://github.com/boostcampwm-2021/web10-CowDogTing/wiki/%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%BC%80%EC%9D%B4%EC%8A%A4)

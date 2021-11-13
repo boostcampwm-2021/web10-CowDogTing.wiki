@@ -2,7 +2,7 @@
 
 - [Atomic 디자인](https://github.com/boostcampwm-2021/web10-CowDogTing/wiki/Atomic-%EB%94%94%EC%9E%90%EC%9D%B8)
 - [ React webpack.config.js 분석 ](https://velog.io/@jinpro/React-CRA)
-- [ Emotion 사용법 ](https://emotion.sh/docs/styled)
+- [ Emotion 사용법 ](https://velog.io/@jinpro/React-emotion-%EC%82%AC%EC%9A%A9%EB%B2%95)
 - [ Recoil ](https://velog.io/@jinpro/Recoil-%EC%82%AC%EC%9A%A9%ED%95%98%EA%B8%B0)
 - [전역상태관리 역사](https://velog.io/@jinpro/React-%EC%A0%84%EC%97%AD-%EC%83%81%ED%83%9C%EA%B4%80%EB%A6%AC-%EC%97%AD%EC%82%AC)
 - [eslint error](https://velog.io/@jinpro/eslint)
@@ -13,6 +13,7 @@
 - [useRef[]](https://velog.io/@jinpro/React-useRef-TypeScript-%EB%B0%B0%EC%97%B4)
 - [무한스크롤](https://velog.io/@jinpro/scroll-%EC%9D%B4%EB%B2%A4%ED%8A%B8)
 - [무한스크롤 성능 개선](https://velog.io/@jinpro/React-Infinity-Scroll-2)
+- [실행 컨텍스트](https://velog.io/@jinpro/JavaScript-%EC%8B%A4%ED%96%89-%EC%BB%A8%ED%85%8D%EC%8A%A4%ED%8A%B8)
 
 # 민태홍
 - [페이지 템플릿](https://github.com/boostcampwm-2021/web10-CowDogTing/wiki/%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80-%ED%85%9C%ED%94%8C%EB%A6%BF)

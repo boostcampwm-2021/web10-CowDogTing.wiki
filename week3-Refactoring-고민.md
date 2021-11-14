@@ -9,9 +9,9 @@
 ### 함수 중복 수정
 - [x] Template/RequestList.tsx => handleModalClick 함수 중복일거 같음
 - [x] Template/ProfileList.tsx => handleModalClick 함수 중복일거 같음
-- [ ] Template/ChatListTemplate.tsx => changeOpenModal 함수 중복일거 같음
-- [ ] Page/CowDogTing.tsx => 무한 스크롤 이벤트 성능 처리
+- [x] Template/ChatListTemplate.tsx => changeOpenModal 함수 중복일거 같음
 - [x] Hook 내부 파일 과연 이게 훅인가??? util 로 넘겨도 될거 같음 => 이름 바꿈
+- [ ] Page/CowDogTing.tsx => 무한 스크롤 이벤트 성능 처리
 
 ### 함수 생성
 - [x] Null check 및 value 체크 함수 만들기

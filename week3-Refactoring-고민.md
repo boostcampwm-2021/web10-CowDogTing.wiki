@@ -60,6 +60,7 @@ const data = ref.current.value;
 
 - value init 상태 변경 해주는 함수 만들기
 
+ => 둘다 ! 사용해서 처리함
 ---
 
 ## Atomic 디자인에 맞게 컴포넌트 수정 - 담당자 : 민태홍

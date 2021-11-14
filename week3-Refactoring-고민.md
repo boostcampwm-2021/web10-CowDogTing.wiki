@@ -25,3 +25,21 @@ const { data } = await axios.post(`${url}${teampUpdateUrl}`)
 와 같이 사용할 수 있지 않을까??
 
 ---
+## Atomic 디자인에 맞게 컴포넌트 수정
+
+- Template/TeamSettingTemplate.tsx dropdown 컴포넌트로 만들기
+- Organism/TeamInfoContainer => InfoContainer로 변경하고 InfoContainer를 불러서 Children에 고정값 넣어서 만든 USERInfoContainer / TeamInfoContainer만들어서 재사용하기
+- Organism/TeamButtonContainer => ButtonContainer로 변경하고 children에 고정값 넣어서 만든 TeamCreateButton / TeamSettingButton 으로 만들어서 재사용하기
+
+
+---
+
+## 하드 코딩 없애기 // 함수 중복 수정
+- Template/RequestList.tsx => handleModalClick 함수 중복일거같음
+
+---
+
+## import 순서
+- 외부 라이브러리
+- Component
+- Function

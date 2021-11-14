@@ -7,8 +7,8 @@
 ## 하드 코딩 없애기 - 담당자 : 김영진
 
 ### 함수 중복 수정
-- [ ] Template/RequestList.tsx => handleModalClick 함수 중복일거 같음
-- [ ] Template/ProfileList.tsx => handleModalClick 함수 중복일거 같음
+- [x] Template/RequestList.tsx => handleModalClick 함수 중복일거 같음
+- [x] Template/ProfileList.tsx => handleModalClick 함수 중복일거 같음
 - [ ] Template/ChatListTemplate.tsx => changeOpenModal 함수 중복일거 같음
 - [ ] Page/CowDogTing.tsx => 무한 스크롤 이벤트 성능 처리
 - [ ] Hook 내부 파일 과연 이게 훅인가??? util 로 넘겨도 될거 같음

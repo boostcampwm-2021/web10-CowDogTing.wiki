@@ -20,6 +20,7 @@
 
 ## Atomic 디자인에 맞게 컴포넌트 수정 - 담당자 : 민태홍
 
+- [ ] container 생성
 - [ ] Template/TeamSettingTemplate.tsx dropdown 컴포넌트로 만들기
 - [ ] Organism/TeamInfoContainer => InfoContainer로 변경하고 InfoContainer를 불러서 Children에 고정값 넣어서 만든 USERInfoContainer / TeamInfoContainer만들어서 재사용하기
 - [ ] Organism/TeamButtonContainer => ButtonContainer로 변경하고 children에 고정값 넣어서 만든 TeamCreateButton / TeamSettingButton 으로 만들어서 재사용하기
@@ -66,7 +67,6 @@ API 서버 에러 -> 400번 이상 STATUS 보내도록 처리 + 클라이언트�
 ---
 
 ## - [ ] useState 여러개 => useReducer 변경
-
 
 ---
 

@@ -29,6 +29,14 @@
 - [ ] Page/Page 에서 userInfo에 따라서 분기해주는거 넣으면 될듯?
 - [ ] Page/LogInPage => 컴포넌트 분리
 - [ ] Organism/NavBar => 지역 / 나이 / 성별 배열로 불가능?
+- [ ] Page/RegisterPage.tsx 분리 => label - input
+- [ ] Page/LoginPage.tsx 분리 => 로컬 로그인 / 소셜 로그인
+- [ ] Page/RequestPage.tsx 분리 => 나에게온 요청 / 내가 보낸 요청
+- [ ] Page/TeamCreatepage 분리 => Atomic 디자인 답게 Template 만들어서 TeamInfoContainer / TeamCreateButtonContainer 따로 빼두자
+- [ ] Organism/Header 분리 => Molecules로 왼쪽 가운데 오른쪽 나누자
+- [ ] Organism/MainBodyRight 분리 => 데이터 객체 배열로 넣어서 map 으로 돌리자
+- [ ] Organism/MyInfo.tsx 분리 => className myinfo 인 부분 분리하자
+- [ ] Organism/NavBar.tsx 분리 => 데이터 객체 배열로 넣어서 MAP으로 돌리자
 
 ---
 

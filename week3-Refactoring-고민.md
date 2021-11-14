@@ -25,21 +25,52 @@ const { data } = await axios.post(`${url}${teampUpdateUrl}`)
 와 같이 사용할 수 있지 않을까??
 
 ---
+
+- Null check 및 value 체크 함수 만들기
+- value init 상태 변경 해주는 함수 만들기
+
+---
+
 ## Atomic 디자인에 맞게 컴포넌트 수정
 
 - Template/TeamSettingTemplate.tsx dropdown 컴포넌트로 만들기
 - Organism/TeamInfoContainer => InfoContainer로 변경하고 InfoContainer를 불러서 Children에 고정값 넣어서 만든 USERInfoContainer / TeamInfoContainer만들어서 재사용하기
 - Organism/TeamButtonContainer => ButtonContainer로 변경하고 children에 고정값 넣어서 만든 TeamCreateButton / TeamSettingButton 으로 만들어서 재사용하기
+- Page/RequestPage => 나에게 온 요청 / 내가 보낸 요청 Template으로 만들어서 정리하기
+- Page/RegisterPage.tsx => 코드 보면 알거임
+- Page/Page 에서 userInfo에 따라서 분기해주는거 넣으면 될듯?
+- Page/LogInPage => 컴포넌트 분리
+- Organism/NavBar => 지역 / 나이 / 성별 배열로 불가능?
 
 
 ---
 
 ## 하드 코딩 없애기 // 함수 중복 수정
-- Template/RequestList.tsx => handleModalClick 함수 중복일거같음
-
+- Template/RequestList.tsx => handleModalClick 함수 중복일거 같음
+- Template/ProfileList.tsx => handleModalClick 함수 중복일거 같음
+- Template/ChatListTemplate.tsx => changeOpenModal 함수 중복일거 같음
+- Page/CowDogTing.tsx => 무한 스크롤 이벤트 성능 처리
+- Hook 내부 파일 과연 이게 훅인가??? util 로 넘겨도 될거 같음
 ---
 
 ## import 순서
 - 외부 라이브러리
 - Component
 - Function
+
+---
+
+## 데이터 요청 실패 성공 이벤트 처리
+
+---
+
+## 로그인 안했을 경우 페이지 URl 이동했을 경우 처리 하기
+
+---
+
+useRef 여러개 사용 하는 경우 ( ex : input값 여러개 ) => 배열로 바꿔야하지 않겠음?
+
+---
+
+useState 여러개 => useReducer 변경
+

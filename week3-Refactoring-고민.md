@@ -22,21 +22,21 @@
 
 - [ ] container 생성
 - [ ] Template/TeamSettingTemplate.tsx dropdown 컴포넌트로 만들기
-- [ ] Organism/TeamInfoContainer => InfoContainer로 변경하고 InfoContainer를 불러서 Children에 고정값 넣어서 만든 USERInfoContainer / TeamInfoContainer만들어서 재사용하기
-- [ ] Organism/TeamButtonContainer => ButtonContainer로 변경하고 children에 고정값 넣어서 만든 TeamCreateButton / TeamSettingButton 으로 만들어서 재사용하기
+- [ ] Organism/TeamInfoContainer => InfoContainer로 변경하고 InfoContainer를 불러서 Children에 고정값 넣어서 만든 USERInfoContainer / TeamInfoContainer만들어서 재사용하기 (USERInfoContainer가 마이페이지에 있는거 말하는건가??)
+- [ ] Organism/TeamButtonContainer => ButtonContainer로 변경하고 children에 고정값 넣어서 만든 TeamCreateButton / TeamSettingButton 으로 만들어서 재사용하기(이미 그렇게 사용하고 있는 것 처럼 보임)
+- [ ] Page/TeamCreatepage 분리 => Atomic 디자인 답게 Template 만들어서 TeamInfoContainer / TeamCreateButtonContainer 따로 빼두자
 - [ ] Page/RequestPage => 나에게 온 요청 / 내가 보낸 요청 Template으로 만들어서 정리하기
 - [ ] Page/RegisterPage.tsx => 코드 보면 알거임
+- [ ] Page/RegisterPage.tsx 분리 => label - input
 - [ ] Page/Page 에서 userInfo에 따라서 분기해주는거 넣으면 될듯?
 - [ ] Page/LogInPage => 컴포넌트 분리
-- [ ] Organism/NavBar => 지역 / 나이 / 성별 배열로 불가능?
-- [ ] Page/RegisterPage.tsx 분리 => label - input
 - [ ] Page/LoginPage.tsx 분리 => 로컬 로그인 / 소셜 로그인
-- [ ] Page/RequestPage.tsx 분리 => 나에게온 요청 / 내가 보낸 요청
-- [ ] Page/TeamCreatepage 분리 => Atomic 디자인 답게 Template 만들어서 TeamInfoContainer / TeamCreateButtonContainer 따로 빼두자
+- [ ] Organism/NavBar => 지역 / 나이 / 성별 배열로 불가능?
+- [ ] Organism/NavBar.tsx 분리 => 데이터 객체 배열로 넣어서 MAP으로 돌리자 
+(두개가 같은 이야기 하는거 맞는지?)
 - [ ] Organism/Header 분리 => Molecules로 왼쪽 가운데 오른쪽 나누자
 - [ ] Organism/MainBodyRight 분리 => 데이터 객체 배열로 넣어서 map 으로 돌리자
-- [ ] Organism/MyInfo.tsx 분리 => className myinfo 인 부분 분리하자
-- [ ] Organism/NavBar.tsx 분리 => 데이터 객체 배열로 넣어서 MAP으로 돌리자
+- [ ] Organism/MyInfo.tsx 분리 => className myinfo 인 부분 분리하자 - header랑 body 분리하라는거 맞나??
 
 ---
 

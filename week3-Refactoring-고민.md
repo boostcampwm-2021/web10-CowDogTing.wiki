@@ -18,7 +18,7 @@
 
 ---
 
-## Atomic 디자인에 맞게 컴포넌트 수정 - 담당자 : 민태홍
+## Atomic 디자인에 맞게 컴포넌트 수정 - 담당자 : 민태홍 , 김영진
 
 - [ ] container 생성
 - [ ] Template/TeamSettingTemplate.tsx dropdown 컴포넌트로 만들기
@@ -26,12 +26,8 @@
 - [ ] Organism/TeamButtonContainer => ButtonContainer로 변경하고 children에 고정값 넣어서 만든 TeamCreateButton / TeamSettingButton 으로 만들어서 재사용하기(이미 그렇게 사용하고 있는 것 처럼 보임)
 - [ ] Page/TeamCreatepage 분리 => Atomic 디자인 답게 Template 만들어서 TeamInfoContainer / TeamCreateButtonContainer 따로 빼두자
 - [ ] Page/RequestPage => 나에게 온 요청 / 내가 보낸 요청 Template으로 만들어서 정리하기
-- [ ] Page/RegisterPage.tsx => 코드 보면 알거임
 - [ ] Page/RegisterPage.tsx 분리 => label - input
-- [ ] Page/Page 에서 userInfo에 따라서 분기해주는거 넣으면 될듯?
-- [ ] Page/LogInPage => 컴포넌트 분리
 - [ ] Page/LoginPage.tsx 분리 => 로컬 로그인 / 소셜 로그인
-- [ ] Organism/NavBar => 지역 / 나이 / 성별 배열로 불가능?
 - [ ] Organism/NavBar.tsx 분리 => 데이터 객체 배열로 넣어서 MAP으로 돌리자 
 (두개가 같은 이야기 하는거 맞는지?)
 - [ ] Organism/Header 분리 => Molecules로 왼쪽 가운데 오른쪽 나누자
@@ -46,7 +42,7 @@
 => 일단은 어느정도 완료 
 ---
 
-## - [ ] 데이터 요청 실패 성공 이벤트 처리 => 담당자 : 홍한솔
+## - [ ] 데이터 요청 실패 성공 이벤트 처리 => 담당자 : 홍한솔 , 이윤성
 기본 로직 
 ```javascript
 try{

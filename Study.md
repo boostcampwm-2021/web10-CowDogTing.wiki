@@ -37,6 +37,7 @@
 - [배경 이미지만 opacity 주는 방법](https://github.com/boostcampwm-2021/web10-CowDogTing/wiki/background-%EC%9D%B4%EB%AF%B8%EC%A7%80%EB%A7%8C-opacity-%EC%A3%BC%EB%8A%94-%EB%B0%A9%EB%B2%95)
 - [Recoil 학습](https://velog.io/@noelsky/series/Recoil-%ED%95%99%EC%8A%B5)
 - [React.Suspense]()
+- [HTTPS/SSL](https://velog.io/@noelsky/HTTPS-vs-HTTP)
 # 같이
 
 - [ axios vs fetch ](https://github.com/boostcampwm-2021/web10-CowDogTing/wiki/axios-VS-fetch)

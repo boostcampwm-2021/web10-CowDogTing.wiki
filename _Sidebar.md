@@ -89,5 +89,5 @@
 
  [우리의 GoMean](https://github.com/boostcampwm-2021/web10-CowDogTing/wiki/%EC%9A%B0%EB%A6%AC%EC%9D%98-%EA%B3%A0%EB%AF%BC)
 
-
+ [중간 점검](https://github.com/boostcampwm-2021/web10-CowDogTing/wiki/4%EC%A3%BC%EC%B0%A8-%EC%A4%91%EA%B0%84-%EC%A0%90%EA%B2%80-%EB%B0%8F-%EC%B6%94%EA%B0%80-%EC%8A%A4%ED%81%AC%EB%9F%BC-11-16)
 # [👽 테스트 케이스](https://github.com/boostcampwm-2021/web10-CowDogTing/wiki/%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%BC%80%EC%9D%B4%EC%8A%A4)

@@ -25,7 +25,7 @@
 - [swagger](https://velog.io/@ddaynew365/Swagger)
 - [cors 문제](https://velog.io/@ddaynew365/express-API-%EC%84%9C%EB%B2%84-res.redirect-cors%EB%AC%B8%EC%A0%9C)
 - [sequelize 문제](https://velog.io/@ddaynew365/sequelize-typescript-%EC%82%AC%EC%9A%A9%EC%8B%9C-%EB%B0%9C%EC%83%9D%ED%95%9C-%EB%AC%B8%EC%A0%9C%EC%A0%90%EB%93%A4)
-- [HTTPS}(https://velog.io/@ddaynew365/https)
+- [HTTPS](https://velog.io/@ddaynew365/https)
 
 # 홍한솔
 

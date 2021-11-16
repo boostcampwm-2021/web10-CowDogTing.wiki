@@ -61,7 +61,7 @@
 
 # 스프린트
 
-[2 주차](https://github.com/boostcampwm-2021/web10-CowDogTing/wiki/2%EC%A3%BC%EC%B0%A8_%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8)
+[2 주차](https://github.com/boostcampwm-2021/web10-CowDogTing/wiki/1%EC%A3%BC%EC%B0%A8_%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8)
 
 [3 주차](https://github.com/boostcampwm-2021/web10-CowDogTing/wiki/3%EC%A3%BC%EC%B0%A8_%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8)
 

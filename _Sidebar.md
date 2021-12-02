@@ -35,40 +35,9 @@
 
 [Git Commit Message 규칙](https://github.com/boostcampwm-2021/web10-CowDogTing/wiki/Git-Commit-Message-%EA%B7%9C%EC%B9%99)
 
-# 📅 일정
-[1 주차](https://github.com/boostcampwm-2021/web10-CowDogTing/projects/1)
-
-[2 주차](https://github.com/boostcampwm-2021/web10-CowDogTing/projects/2)
-
-[3 주차](https://github.com/boostcampwm-2021/web10-CowDogTing/projects/3)
-
-[4 주차](https://github.com/boostcampwm-2021/web10-CowDogTing/projects/4)
-
-[5 주차](https://github.com/boostcampwm-2021/web10-CowDogTing/projects/5)
-
-[6 주차](https://github.com/boostcampwm-2021/web10-CowDogTing/projects/6)
+# [📅 일정](https://github.com/boostcampwm-2021/web10-CowDogTing/wiki/%F0%9F%93%85---%EA%B0%9C%EB%B0%9C-%EC%9D%BC%EC%A0%95-%EB%B0%8F-%EA%B0%9C%EB%B0%9C-%ED%99%9C%EB%8F%99)
 
 # [🙆🏻 데일리 스크럼](https://github.com/boostcampwm-2021/web10-CowDogTing/wiki/%F0%9F%99%86%F0%9F%8F%BB--%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
-
-# 멘토님과의 시간
-
-- [2주차](https://github.com/boostcampwm-2021/web10-CowDogTing/wiki/2%EC%A3%BC%EC%B0%A8-%EB%A9%98%ED%86%A0%EB%8B%98%EA%B3%BC%EC%9D%98-%EC%8B%9C%EA%B0%84)
-
-- [3주차](https://github.com/boostcampwm-2021/web10-CowDogTing/wiki/3%EC%A3%BC%EC%B0%A8-%EB%A9%98%ED%86%A0%EB%8B%98%EA%B3%BC%EC%9D%98-%EC%8B%9C%EA%B0%84)
-
-- [4주차](https://github.com/boostcampwm-2021/web10-CowDogTing/wiki/%EB%A9%98%ED%86%A0%EB%8B%98%EA%B3%BC%EC%9D%98-%EC%8B%9C%EA%B0%84-4%EC%A3%BC%EC%B0%A8)
-
-- [5주차](https://github.com/boostcampwm-2021/web10-CowDogTing/wiki/5%EC%A3%BC%EC%B0%A8-%EB%A9%98%ED%86%A0%EB%8B%98%EA%B3%BC%EC%9D%98-%EC%8B%9C%EA%B0%84)
-
-- [6주차](https://github.com/boostcampwm-2021/web10-CowDogTing/wiki/6%EC%A3%BC%EC%B0%A8-%EB%A9%98%ED%86%A0%EB%8B%98%EA%B3%BC%EC%9D%98-%EC%8B%9C%EA%B0%84)
-
-# 🔧 리팩토링
-
-- [2주차](https://github.com/boostcampwm-2021/web10-CowDogTing/wiki/1%EC%A3%BC%EC%B0%A8-%EB%A6%AC%ED%8C%A9%ED%86%A0%EB%A7%81)
-
-- [3주차](https://github.com/boostcampwm-2021/web10-CowDogTing/wiki/3%EC%A3%BC%EC%B0%A8-%EB%A6%AC%ED%8E%99%ED%86%A0%EB%A7%81)
-
-- [4주차](https://github.com/boostcampwm-2021/web10-CowDogTing/wiki/4%EC%A3%BC%EC%B0%A8-%EB%A6%AC%ED%8C%A9%ED%86%A0%EB%A7%81)
 
 # 🎸 기타
  [고려사항 및 에러](https://github.com/boostcampwm-2021/web10-CowDogTing/wiki/%EA%B3%A0%EB%A0%A4%EC%82%AC%ED%95%AD-%EB%B0%8F-%EC%97%90%EB%9F%AC%EC%82%AC%ED%95%AD)
@@ -78,4 +47,3 @@
  [우리의 GoMean](https://github.com/boostcampwm-2021/web10-CowDogTing/wiki/%EC%9A%B0%EB%A6%AC%EC%9D%98-%EA%B3%A0%EB%AF%BC)
 
  [중간 점검](https://github.com/boostcampwm-2021/web10-CowDogTing/wiki/4%EC%A3%BC%EC%B0%A8-%EC%A4%91%EA%B0%84-%EC%A0%90%EA%B2%80-%EB%B0%8F-%EC%B6%94%EA%B0%80-%EC%8A%A4%ED%81%AC%EB%9F%BC-11-16)
-# [👽 테스트 케이스](https://github.com/boostcampwm-2021/web10-CowDogTing/wiki/%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%BC%80%EC%9D%B4%EC%8A%A4)

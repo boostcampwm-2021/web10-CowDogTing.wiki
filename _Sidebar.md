@@ -35,7 +35,7 @@
 
 [Git Commit Message 규칙](https://github.com/boostcampwm-2021/web10-CowDogTing/wiki/Git-Commit-Message-%EA%B7%9C%EC%B9%99)
 
-# [📅 일정](https://github.com/boostcampwm-2021/web10-CowDogTing/wiki/%F0%9F%93%85---%EA%B0%9C%EB%B0%9C-%EC%9D%BC%EC%A0%95-%EB%B0%8F-%EA%B0%9C%EB%B0%9C-%ED%99%9C%EB%8F%99)
+# [📅 개발 일정](https://github.com/boostcampwm-2021/web10-CowDogTing/wiki/%F0%9F%93%85---%EA%B0%9C%EB%B0%9C-%EC%9D%BC%EC%A0%95-%EB%B0%8F-%EA%B0%9C%EB%B0%9C-%ED%99%9C%EB%8F%99)
 
 # [🙆🏻 데일리 스크럼](https://github.com/boostcampwm-2021/web10-CowDogTing/wiki/%F0%9F%99%86%F0%9F%8F%BB--%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 

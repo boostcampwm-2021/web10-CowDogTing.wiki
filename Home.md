@@ -15,6 +15,8 @@ COWDOGTING
 <img src="https://img.shields.io/badge/Prettier-000000?style=for-the-badge&logo=prettier&logoColor=white">
 <img src="https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=Swagger&logoColor=black">
 <img src="https://img.shields.io/badge/Sequelize-52B0E7?style=for-the-badge&logo=Sequelize&logoColor=black">
+<img src="https://img.shields.io/badge/WebRTC-000000?style=for-the-badge&logo=WebRTC&logoColor=white">
+<img src="https://img.shields.io/badge/Socket.io-F7DF1E?style=for-the-badge&logo=Socket.io&logoColor=white">
 
 
 

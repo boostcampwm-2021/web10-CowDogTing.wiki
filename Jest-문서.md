@@ -1,8 +1,11 @@
 # Client Util Func Unit Test Used Jest
 
-## api.test.js
+<details>
 
-### chatHandler
+<summary>API Test</summary>
+
+  <details>
+    <summary>chatHandler</summary>
 
 - chatInfoHandler
 - chatMessagesHandler
@@ -11,31 +14,60 @@
 - postChatReadHandler
 - postImageHandler
 
-### requestHandler
+  </details>
+
+  <details>
+    <summary>requestHandler</summary>
 
 - acceptHandler
 - denyHandler
 - requestApiHandler
-- requestHandler
+- requestHandle
 
-### teamHandler
+  </details>
+
+  <details>
+    <summary>teamHandler</summary>
 
 - teamCreateHandler
 - teamExitHandler
 - teamInfoHandler
 - teamInviteHandler
 - teamUpdateHandler
+  </details>
 
-### UserHandler
+  <details>
+    <summary>UserHandler</summary>
 
 - profileHandler
 - userHandler
 - userHandler
 - userInfoHandler
+  </details>
 
-### validationHandler
+  <details>
+    <summary>validationHandler</summary>
 
 - checkIdValidationHandler
 - loginHandler
 - logOutHandler
 - registerHandler
+  </details>
+</details>
+
+---
+
+<details>
+<summary>Util Test</summary>
+- handleModalClick
+- checkLogin
+- fromImageToForm
+- makeCategory
+- transAgeToNumber
+</details>
+
+---
+
+<details>
+<summary>Hook Test</summary>
+</details>

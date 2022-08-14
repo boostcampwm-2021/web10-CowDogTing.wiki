@@ -8,14 +8,10 @@
     <summary>chatHandler</summary>
 
 - chatInfoHandler
-  - used changeMyInfo API Func 
-    - Input { id , location , age , info }
-    - Output true | false
-  - test("changeMyInfo API is Success")
-  - test("changeMyInfo API is Id Fail")
-  - test("changeMyInfo API is location Fail")
-  - test("changeMyInfo API is age Fail")
-  - test("changeMyInfo API is info Fail")
+  - used getFetch API Func
+    - Input { url : CHAT_INFO_URL , query : "" }
+    - Output ChatInfoType []
+  - test("getChatInfo API is Success")
 
 - chatMessagesHandler
   - used getChatmessage API Func 
@@ -26,15 +22,17 @@
   - test("getChatMessage API is chatRoomId Fail")
 
 - joinChatHandler
-- postChatHandler
+  - used getFetch API Func
+    - Input { url : JOIN_CHAT_URL, query : "" }
+    - Output joinChatType[]
+  - test("getjJoinChat API is Success");
+
 - postChatReadHandler
   - used changeNotReadToRead API Func 
     - Input number
     - Output number
   - test("chgangeNotReadToRead API is Success")
   - test("chgangeNotReadToRead API is Fail")
-
-- postImageHandler
 
   </details>
 
@@ -69,6 +67,10 @@
   - test("requestChat API is From same To Fail")
 
 - requestHandle
+  - used getFetch API Func
+    - Input { url : REQUEST_URL, query : "" }
+    - Output RequestType[]
+  - test("getRequestInfo API is Success")
 
   </details>
 
@@ -89,11 +91,10 @@
   - test("exitTeam API Success")
 
 - teamInfoHandler
-  - used changeTeamInfo API Func
-    - Input { teamName, teamInfo, location } 
-    - Output true or false
-  - test("changeTeamInfo API Success")
-  - test("changeTeamInfo API Fail")
+  - used getFetch API Func
+    - Input { url : TEAM_INFO_URL, query : "" } 
+    - Output TeamInfoType
+  - test("getTeamInfo API Success")
 
 - teamInviteHandler
   - used inviteTeam API Func
@@ -103,15 +104,39 @@
   - test("inviteTeam API Fail")
 
 - teamUpdateHandler
+  - used changeTeamInfo API Func
+    - Input { teamName, teamInfo, location } 
+    - Output true or false
+  - test("changeTeamInfo API Success")
+  - test("changeTeamInfo API Fail")
+
   </details>
 
   <details>
     <summary>UserHandler</summary>
 
 - profileHandler
+  - used getFetch API Func
+    - Input { url : "PROFILE_API_URL" , query : "person,index,category" }
+    - Output ProfileType[]
+  - test("getProfile API is Success")
+
 - userHandler
-- userHandler
+  - used getFetch API Func
+    - Input { url : USER_URL , query : "" }
+    - Output PersonInfoType
+  - test("getUserInfo API is Success")
+
 - userInfoHandler
+  - used changeMyInfo API Func 
+    - Input { id , location , age , info }
+    - Output true | false
+  - test("changeMyInfo API is Success")
+  - test("changeMyInfo API is Id Fail")
+  - test("changeMyInfo API is location Fail")
+  - test("changeMyInfo API is age Fail")
+  - test("changeMyInfo API is info Fail")
+
   </details>
 
   <details>

@@ -1,8 +1,7 @@
 # Client Util Func Unit Test Used Jest
 
-<details>
 
-<summary>API Test</summary>
+## API Test
 
   <details>
     <summary>chatHandler</summary>
@@ -176,21 +175,3 @@
   - test("registerUser API is info error")
 
   </details>
-</details>
-
----
-
-<details>
-<summary>Util Test</summary>
-- handleModalClick
-- checkLogin
-- fromImageToForm
-- makeCategory
-- transAgeToNumber
-</details>
-
----
-
-<details>
-<summary>Hook Test</summary>
-</details>

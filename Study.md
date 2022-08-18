@@ -2,6 +2,7 @@
 
 - [Atomic 디자인](https://github.com/boostcampwm-2021/web10-CowDogTing/wiki/Atomic-%EB%94%94%EC%9E%90%EC%9D%B8)
 - [Infinity Scroll 비교 분석](https://velog.io/@0_jin/%EB%AC%B4%ED%95%9C%EC%8A%A4%ED%81%AC%EB%A1%A4-%EC%84%B1%EB%8A%A5-%EA%B0%9C%EC%84%A0)
+- [Code splitting 적용](https://velog.io/@0_jin/WebVitals-10-%EB%8B%A8%EC%B6%95%EC%8B%9C%ED%82%A4%EA%B8%B0)
 - [회고1](https://velog.io/@0_jin/%EC%86%8C%EA%B0%9C%ED%8C%85-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%ED%9A%8C%EA%B3%A0)
 
 # 민태홍
